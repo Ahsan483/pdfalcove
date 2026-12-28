@@ -4,6 +4,8 @@ Most free PDF websites send your file to their server first. PagesDesk does the 
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/pagesdesk)** or [download it](#download). Free, No upload, No sign-up, No daily limit.
 
+Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [PagesDesk on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/pagesdesk).
+
 ![Four pages of a sample agreement in PagesDesk, with buttons to turn, copy and delete](docs/pagesdesk-pages.webp)
 
 ## What it does
@@ -66,6 +68,12 @@ No. When you close the app, the pages are gone, so save the PDF first.
 
 **Can I install it and use it offline?**
 Yes. There are installers for Windows, Mac and Linux. On a Chromebook or Android phone, open the app in Chrome and use "Install the app". On an iPhone, use Share, then Add to Home Screen. After you have opened it once online, it also opens without a connection.
+
+## Guides
+
+- [How to merge, split and sign a PDF without uploading it](https://www.codeprojectsofficial.com/blog/edit-pdf-without-uploading)
+- [How to turn phone photos of documents into one PDF](https://www.codeprojectsofficial.com/blog/turn-photos-into-one-pdf)
+- [How to add page numbers to a PDF](https://www.codeprojectsofficial.com/blog/add-page-numbers-to-a-pdf)
 
 ## Privacy
 
