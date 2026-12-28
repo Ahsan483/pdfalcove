@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 env:
-  APP: PagesDesk
+  APP: PDFAlcove
 jobs:
   windows:
     runs-on: windows-latest

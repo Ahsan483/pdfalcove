@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
 env:
-  APP: PagesDesk
+  APP: PDFAlcove
 jobs:
   test:
     runs-on: ubuntu-latest

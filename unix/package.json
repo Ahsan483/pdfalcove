@@ -1,9 +1,9 @@
 {
-  "name": "pagesdesk",
-  "productName": "PagesDesk",
-  "version": "1.0.0",
+  "name": "pdfalcove",
+  "productName": "PDFAlcove",
+  "version": "1.1.0",
   "description": "Combine, split, sign and shrink PDF files without uploading them.",
-  "homepage": "https://www.codeprojectsofficial.com/tools/pagesdesk",
+  "homepage": "https://www.codeprojectsofficial.com/tools/pdfalcove",
   "author": {
     "name": "Code Projects",
     "email": "codeprojectsofficial@gmail.com"
@@ -16,7 +16,7 @@
     "electron-builder": "26.18.0"
   },
   "build": {
-    "appId": "com.codeprojectsofficial.pagesdesk",
+    "appId": "com.codeprojectsofficial.pdfalcove",
     "copyright": "Code Projects",
     "files": [
       "main.js",
