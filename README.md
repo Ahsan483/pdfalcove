@@ -1,6 +1,6 @@
 # PDFAlcove: sign, merge and split PDFs without uploading
 
-Most free PDF websites send your file to their server first. PDFAlcove does the work on your own device, so contracts, ID scans and bank statements stay with you.
+PDFAlcove is a free PDF tool that works on your own device. Most free PDF websites send your file to their server first. Here a contract or a bank statement never leaves your computer.
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/pdfalcove)** or [download it](#download). Free, No upload, No sign-up, No daily limit.
 
